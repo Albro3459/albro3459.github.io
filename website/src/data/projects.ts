@@ -160,7 +160,7 @@ export const projects: Project[] = [
   {
     slug: 'ai-developer-tools', name: 'AI & Developer Tools', category: 'Developer tools', kind: 'CLI TOOLS · AGENT INTEGRATIONS',
     headline: 'Tools for coding-agent workflows',
-    description: 'Tools for coding remotely, sharing persistent Chrome sessions with AI assistants, and managing agent profiles and chat history.',
+    description: 'Tools for remote coding, AI agent browser use, and managing agent profiles and chat history.',
     tags: ['Node.js', 'Chrome CDP', 'MCP', 'CLI'],
     intro: 'I built tools for AI-assisted development, including CodeWarp’s browser terminal integration, remote coding-agent access, persistent browser sessions, separate provider profiles, and conversation retrieval. I also maintain a VS Code debugger extension fork.',
     role: 'Browser integration, CLI development & open-source maintenance',
