@@ -476,39 +476,57 @@ h2 span {
 }
 
 .visual-ai-developer-tools {
-  background:#172944;
-  color:#dbe8fa;
+  container-type:inline-size;
+  background:#152238;
+  color:#eff5ff;
+}
+
+.visual-ai-developer-tools .visual-caption {
+  color:#a0c9ff;
 }
 
 .toolkit-art {
   position:absolute;
-  inset:24% 8%;
+  inset:52px 7% 24px;
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   align-content:center;
-  gap:12px;
+  gap:clamp(12px,4cqi,44px);
 }
 
-.toolkit-art span {
-  display:flex;
-  align-items:center;
-  min-height:49px;
-  padding:12px;
-  border:1px solid #44618a;
-  border-radius:5px;
-  background:#233c5d;
-  font:12px/1.6 var(--mono);
+.toolkit-art p {
+  margin:0 0 6px;
+  color:#a0c9ff;
+  font:400 clamp(9px,1.65cqi,13px)/1.4 var(--mono);
+  letter-spacing:.09em;
+  text-transform:uppercase;
+}
+
+.toolkit-art ul {
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.toolkit-art li {
+  display:grid;
+  gap:2px;
+  padding:clamp(4px,1.05cqi,12px) 0;
+  border-top:1px solid #39516f;
+}
+
+.toolkit-art b {
+  font:400 clamp(11px,2.3cqi,19px)/1.35 var(--mono);
+}
+
+.toolkit-art li span {
+  color:#b5c8df;
+  font-size:clamp(10px,1.9cqi,14px);
+  line-height:1.4;
 }
 
 .case-cover .toolkit-art {
-  inset:23% 12%;
-  gap:20px;
-}
-
-.case-cover .toolkit-art span {
-  font-size:20px;
-  min-height:76px;
-  padding:20px;
+  inset:74px 10% 38px;
 }
 
 .phone-trio {
@@ -2515,27 +2533,6 @@ h2 span {
   .project-mention {
     flex-direction:column;
     align-items:flex-start;
-  }
-
-  .toolkit-art {
-    gap:8px;
-  }
-
-  .toolkit-art span {
-    font-size:10px;
-    min-height:40px;
-    padding:8px;
-  }
-
-  .case-cover .toolkit-art {
-    inset:24% 8%;
-    gap:10px;
-  }
-
-  .case-cover .toolkit-art span {
-    font-size:11px;
-    min-height:45px;
-    padding:10px;
   }
 
   .shelf-phone {

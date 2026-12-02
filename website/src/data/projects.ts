@@ -8,6 +8,8 @@ export type ProjectScreenshot = {
 
 export type DeveloperTool = {
   name: string;
+  group: 'Remote & browser' | 'Agent utilities';
+  summary: string;
   description: string;
   repository: string;
   caseStudy?: string;
@@ -18,18 +20,24 @@ export type DeveloperTool = {
 export const developerTools: DeveloperTool[] = [
   {
     name: 'CodeWarp',
+    group: 'Remote & browser',
+    summary: 'Browser coding workspace',
     description: 'A T3 Code fork with Warp terminals that survive browser refreshes and a file panel for browsing and editing over SSH.',
     repository: 'https://github.com/Albro3459/CodeWarp',
     caseStudy: '/projects/codewarp/',
   },
   {
     name: 'CodeLaunch',
+    group: 'Remote & browser',
+    summary: 'Remote access setup',
     description: 'Setup automation and documentation for remote access to T3 Code or CodeWarp, with optional Cloudflare Tunnel and Access integration.',
     repository: 'https://github.com/Albro3459/CodeLaunch',
     caseStudy: '/projects/codelaunch/',
   },
   {
     name: 'br0wser',
+    group: 'Remote & browser',
+    summary: 'Reusable Chrome sessions',
     description: 'A CLI that lets coding agents reconnect to Chrome through the DevTools Protocol while preserving tabs, cookies, and signed-in sessions.',
     repository: 'https://github.com/Albro3459/br0wser',
     caseStudy: '/projects/br0wser/',
@@ -37,12 +45,16 @@ export const developerTools: DeveloperTool[] = [
   },
   {
     name: 't3-profile',
+    group: 'Agent utilities',
+    summary: 'AI coding profiles',
     description: 'A CLI for managing multiple Claude and Codex profiles in T3 Code, keeping authentication separate while optionally sharing configuration and skills.',
     repository: 'https://github.com/Albro3459/t3-profile',
     destination: { label: 'npm package', url: 'https://www.npmjs.com/package/@albro3459/t3-profile' },
   },
   {
     name: 't3-thread',
+    group: 'Agent utilities',
+    summary: 'T3 Code chat history',
     description: 'Read-only T3 Code conversation retrieval through a Node.js CLI and ESM API, with SQLite access, bounded history, and versioned JSON and JSONL output.',
     repository: 'https://github.com/Albro3459/t3-thread',
     caseStudy: '/projects/t3-thread/',
@@ -50,12 +62,16 @@ export const developerTools: DeveloperTool[] = [
   },
   {
     name: 'codex-thread',
+    group: 'Agent utilities',
+    summary: 'Codex chat history',
     description: 'A CLI for finding and reading local Codex conversations through a private app-server process, including selected turns and subagent relationships.',
     repository: 'https://github.com/Albro3459/codex-thread',
     destination: { label: 'npm package', url: 'https://www.npmjs.com/package/@albro3459/codex-thread' },
   },
   {
     name: 'VS Code Debugger MCP',
+    group: 'Agent utilities',
+    summary: 'Agent-assisted debugging',
     description: 'A maintained fork of the VS Code debugger extension, with updated MCP transports, client configuration, and fixes for agent debugging workflows.',
     repository: 'https://github.com/Albro3459/VsCodeDebugger-MCP',
     destination: { label: 'VS Code Marketplace', url: 'https://marketplace.visualstudio.com/items?itemName=Albro3459.mcp-vscode-debugger' },
@@ -144,7 +160,7 @@ export const projects: Project[] = [
   {
     slug: 'ai-developer-tools', name: 'AI & Developer Tools', category: 'Developer tools', kind: 'CLI TOOLS · AGENT INTEGRATIONS',
     headline: 'Tools for coding-agent workflows',
-    description: 'CodeWarp, remote coding setup, browser automation, profile management, conversation retrieval, and VS Code debugging integrations.',
+    description: 'Tools for coding remotely, automating tasks in Chrome, and managing AI coding sessions.',
     tags: ['Node.js', 'Chrome CDP', 'MCP', 'CLI'],
     intro: 'I built tools for AI-assisted development, including CodeWarp’s browser terminal integration, remote coding-agent access, persistent browser sessions, separate provider profiles, and conversation retrieval. I also maintain a VS Code debugger extension fork.',
     role: 'Browser integration, CLI development & open-source maintenance',
