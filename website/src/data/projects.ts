@@ -13,17 +13,14 @@ export type DeveloperTool = {
   caseStudy?: string;
   destination?: { label: string; url: string };
   credit?: string;
-  screenshot?: ProjectScreenshot;
 };
 
 export const developerTools: DeveloperTool[] = [
   {
     name: 'CodeWarp',
-    description: 'A T3 Code fork that embeds Warp in the browser. Each thread has its own terminal tabs and split panes, and running shells survive a page refresh. Open and edit remote files over an existing Warp SSH session. In Chrome benchmarks of the standalone Warp host, my changes cut the Wasm file from 106 MB to 50 MB and Wasm memory with 20 idle terminal tabs from 211 MB to 54 MB.',
+    description: 'A T3 Code fork with Warp terminals that survive browser refreshes and a file panel for browsing and editing over SSH.',
     repository: 'https://github.com/Albro3459/CodeWarp',
-    destination: { label: 'Read the benchmarks', url: 'https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes' },
-    credit: 'Built on T3 Code, Warp, and PanelWarp. I developed the browser integration and verified the terminal and file workflows in Chrome.',
-    screenshot: { file: 'codewarp-desktop', alt: 'CodeWarp in dark mode with Nightly artwork, a draft thread, and two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
+    caseStudy: '/projects/codewarp/',
   },
   {
     name: 'CodeLaunch',
@@ -192,6 +189,24 @@ export const projects: Project[] = [
       { file: 'catch-registration', alt: 'The Catch account registration screen', caption: 'Account registration.' },
     ],
     credit: 'Created with GitHub collaborators markstubbs04, MParkerP, rferrell03, and Myles82. The public repository is a copy of the private team project, so the original commit history is unavailable.',
+  },
+  {
+    slug: 'codewarp', name: 'CodeWarp', category: 'Developer tools', kind: 'DEVELOPER TOOLS · REMOTE WORKFLOWS',
+    isFeatured: false,
+    headline: 'Persistent Warp terminals and SSH file editing in T3 Code',
+    description: 'A browser-tested T3 Code fork with persistent Warp terminals, SSH file editing, and a lighter WebAssembly build.',
+    tags: ['Rust', 'WebAssembly', 'TypeScript', 'SSH'], repository: 'https://github.com/Albro3459/CodeWarp',
+    intro: 'Integrated Warp’s WebAssembly terminal into T3 Code using PanelWarp. I built and tested the browser integration for remote development, with a file panel and terminals that stay with each coding thread.',
+    role: 'Browser integration, terminal performance & remote file editing',
+    highlights: [
+      { title: 'Terminals that survive refresh', description: 'One Warp runtime per browser tab serves separate terminal tabs and split panes for each thread. The terminal host keeps shells running when the page refreshes.' },
+      { title: 'File editing over SSH', description: 'Browse directories, preview files, and edit them over an active SSH session opened in Warp.' },
+      { title: 'WebAssembly performance', description: 'In Chrome benchmarks of the standalone Warp host, my changes reduced the Wasm binary from 106 MB to 50 MB and cut Wasm memory from 211 MB to 54 MB with 20 idle terminal tabs.', link: { label: 'Benchmark results', url: 'https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes' } },
+    ],
+    images: [
+      { file: 'codewarp-desktop', alt: 'CodeWarp in dark mode with Nightly artwork, a draft thread, and two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
+    ],
+    credit: 'Built on T3 Code, Warp, and PanelWarp.',
   },
   {
     slug: 'codelaunch', name: 'CodeLaunch', category: 'Developer tools', kind: 'DEVELOPER TOOLS · REMOTE WORKFLOWS',

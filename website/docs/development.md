@@ -22,7 +22,7 @@ npm run build
 npm run preview
 ```
 
-The build runs Astro’s TypeScript checks and generates eleven static pages: the homepage, nine project pages, and a custom 404 page. It also publishes the resume PDF through a static file endpoint. No server is required for deployment.
+The build runs Astro’s TypeScript checks and generates the homepage, project pages, and a custom 404 page. It also publishes the resume PDF through a static file endpoint. No server is required for deployment.
 
 ## Resume
 
@@ -34,7 +34,7 @@ The endpoint reads the sibling resume directory, so the PDF has one source locat
 
 Project copy and metadata live in the typed project data module. The homepage contains experience and education content from the supplied resume. Global styles define the responsive layout and both themes. All fonts, screenshots, and the resume are served locally.
 
-The homepage features CloudGateway, StreamTrack, Shelf, AI & Developer Tools, ClipboardHistory, and The Catch. The tools page groups CodeWarp, CodeLaunch, br0wser, t3-profile, t3-thread, codex-thread, and the maintained VS Code Debugger MCP fork. Individual CodeLaunch, br0wser, and t3-thread pages remain available. CloudLaunch is covered in CloudGateway’s history. Wordle Archive Navigation links directly to its Chrome Web Store listing.
+The homepage features CloudGateway, StreamTrack, Shelf, AI & Developer Tools, ClipboardHistory, and The Catch. The tools page groups CodeWarp, CodeLaunch, br0wser, t3-profile, t3-thread, codex-thread, and the maintained VS Code Debugger MCP fork. CodeWarp, CodeLaunch, br0wser, and t3-thread have individual project pages. CloudLaunch is covered in CloudGateway’s history. Wordle Archive Navigation links directly to its Chrome Web Store listing.
 
 The project cards link to full case studies. Gallery buttons open accessible native dialogs with Escape support and focus restoration. Project filters use pressed button states, experience rows use native details elements, and reveal effects respect reduced motion. Core content and navigation work without JavaScript.
 

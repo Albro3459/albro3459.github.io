@@ -612,8 +612,19 @@ h2 span {
   width:70px;
 }
 
+.visual-codewarp,
 .visual-codelaunch {
   background:#e5ebf5;
+}
+
+.codewarp-screen {
+  position:absolute;
+  top:65px;
+  left:50%;
+  width:min(86%,730px);
+  height:calc(100% - 95px);
+  object-fit:contain;
+  transform:translateX(-50%);
 }
 
 .codelaunch-screen {
@@ -640,9 +651,7 @@ h2 span {
   top:102px;
   right:8%;
   width:21%;
-  height:231px;
-  object-fit:cover;
-  object-position:top;
+  height:auto;
   border:4px solid #243853;
   border-radius:16px;
   transform:rotate(6deg);
@@ -1194,8 +1203,7 @@ h2 span {
 }
 
 .case-cover .codelaunch-phone {
-  width:17%;
-  height:425px;
+  width:min(17%,197px);
   right:17%;
   top:110px;
   border-radius:24px;
@@ -1355,15 +1363,6 @@ h2 span {
   margin-top:16px;
 }
 
-.developer-tool .gallery-figure {
-  margin-top:18px;
-}
-
-.developer-tool .gallery-trigger {
-  height:auto;
-  padding:0;
-}
-
 .case-credit {
   font-size:11px!important;
   color:var(--muted);
@@ -1410,6 +1409,16 @@ h2 span {
 .gallery-figure {
   margin:0;
   min-width:0;
+}
+
+.case-gallery>.gallery-figure:only-child {
+  grid-column:1 / -1;
+  width:min(100%,960px);
+  margin-inline:auto;
+}
+
+.case-gallery>.gallery-figure:only-child .gallery-trigger {
+  height:auto;
 }
 
 .gallery-trigger {
@@ -1534,9 +1543,6 @@ h2 span {
   .codelaunch-screen>img {
     height:265px;
   }
-  .codelaunch-phone {
-    height:265px;
-  }
   .phone-trio {
     top:70px;
   }
@@ -1558,9 +1564,6 @@ h2 span {
   }
   .codelaunch-screen>img {
     height:200px;
-  }
-  .codelaunch-phone {
-    height:208px;
   }
   .phone-trio {
     gap:10px;
@@ -1652,7 +1655,6 @@ h2 span {
     top:101px;
     right:6%;
     width:23%;
-    height:174px;
     border-width:3px;
     border-radius:12px;
   }
@@ -1754,7 +1756,7 @@ h2 span {
     height:320px;
   }
   .case-cover .codelaunch-phone {
-    height:315px;
+    width:min(23%,149px);
   }
   .case-cover .terminal-art {
     width:72%;
@@ -1909,7 +1911,6 @@ h2 span {
     height:200px;
   }
   .codelaunch-phone {
-    height:207px;
     top:106px;
     right:8%;
     width:22%;
@@ -2154,10 +2155,9 @@ h2 span {
     height:210px;
   }
   .case-cover .codelaunch-phone {
-    width:23%;
+    width:min(23%,100px);
     right:7%;
     top:110px;
-    height:216px;
     border-radius:14px;
   }
   .case-cover .clipboard-art {
