@@ -23,7 +23,7 @@ export const developerTools: DeveloperTool[] = [
     repository: 'https://github.com/Albro3459/CodeWarp',
     destination: { label: 'Read the benchmarks', url: 'https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes' },
     credit: 'Built on T3 Code, Warp, and PanelWarp. I developed the browser integration and verified the terminal and file workflows in Chrome.',
-    screenshot: { file: 'codewarp-desktop', alt: 'CodeWarp demo workspace with a draft thread beside two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
+    screenshot: { file: 'codewarp-desktop', alt: 'CodeWarp in dark mode with Nightly artwork, a draft thread, and two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
   },
   {
     name: 'CodeLaunch',

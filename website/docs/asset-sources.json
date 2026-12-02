@@ -43,10 +43,10 @@
   },
   {
     "name": "codewarp-desktop",
-    "source": "Browser capture of the CodeWarp release running locally with a demo workspace",
+    "source": "Browser capture of the CodeWarp release in dark mode with Nightly artwork and a demo workspace",
     "file": "/images/codewarp-desktop.webp",
-    "originalBytes": 816004,
-    "optimizedBytes": 31180
+    "originalBytes": 966461,
+    "optimizedBytes": 32010
   },
   {
     "name": "codelaunch-desktop",
