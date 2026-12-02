@@ -42,6 +42,13 @@
     "optimizedBytes": 181816
   },
   {
+    "name": "codewarp-desktop",
+    "source": "Browser capture of the CodeWarp release in dark mode with Nightly artwork and a demo workspace",
+    "file": "/images/codewarp-desktop.webp",
+    "originalBytes": 966461,
+    "optimizedBytes": 32010
+  },
+  {
     "name": "codelaunch-desktop",
     "source": "https://github.com/user-attachments/assets/f3b13d12-4650-4609-be0e-618bef6e66ed",
     "file": "/images/codelaunch-desktop.webp",

@@ -1,5 +1,15 @@
+export type ProjectScreenshot = {
+  file: string;
+  alt: string;
+  caption: string;
+  width?: number;
+  height?: number;
+};
+
 export type DeveloperTool = {
   name: string;
+  group: 'Remote & browser' | 'Agent utilities';
+  summary: string;
   description: string;
   repository: string;
   caseStudy?: string;
@@ -9,13 +19,25 @@ export type DeveloperTool = {
 
 export const developerTools: DeveloperTool[] = [
   {
+    name: 'CodeWarp',
+    group: 'Remote & browser',
+    summary: 'Browser coding workspace',
+    description: 'A T3 Code fork with Warp terminals that survive browser refreshes and a file panel for browsing and editing over SSH.',
+    repository: 'https://github.com/Albro3459/CodeWarp',
+    caseStudy: '/projects/codewarp/',
+  },
+  {
     name: 'CodeLaunch',
-    description: 'Setup automation and documentation for remote coding-agent access through T3 Connect, with optional Cloudflare Tunnel and Access integration.',
+    group: 'Remote & browser',
+    summary: 'Remote access setup',
+    description: 'Setup automation and documentation for remote access to T3 Code or CodeWarp, with optional Cloudflare Tunnel and Access integration.',
     repository: 'https://github.com/Albro3459/CodeLaunch',
     caseStudy: '/projects/codelaunch/',
   },
   {
     name: 'br0wser',
+    group: 'Remote & browser',
+    summary: 'Persistent Chrome sessions',
     description: 'A CLI that lets coding agents reconnect to Chrome through the DevTools Protocol while preserving tabs, cookies, and signed-in sessions.',
     repository: 'https://github.com/Albro3459/br0wser',
     caseStudy: '/projects/br0wser/',
@@ -23,12 +45,16 @@ export const developerTools: DeveloperTool[] = [
   },
   {
     name: 't3-profile',
+    group: 'Agent utilities',
+    summary: 'AI coding profiles',
     description: 'A CLI for managing multiple Claude and Codex profiles in T3 Code, keeping authentication separate while optionally sharing configuration and skills.',
     repository: 'https://github.com/Albro3459/t3-profile',
     destination: { label: 'npm package', url: 'https://www.npmjs.com/package/@albro3459/t3-profile' },
   },
   {
     name: 't3-thread',
+    group: 'Agent utilities',
+    summary: 'T3 Code chat history',
     description: 'Read-only T3 Code conversation retrieval through a Node.js CLI and ESM API, with SQLite access, bounded history, and versioned JSON and JSONL output.',
     repository: 'https://github.com/Albro3459/t3-thread',
     caseStudy: '/projects/t3-thread/',
@@ -36,12 +62,16 @@ export const developerTools: DeveloperTool[] = [
   },
   {
     name: 'codex-thread',
+    group: 'Agent utilities',
+    summary: 'Codex chat history',
     description: 'A CLI for finding and reading local Codex conversations through a private app-server process, including selected turns and subagent relationships.',
     repository: 'https://github.com/Albro3459/codex-thread',
     destination: { label: 'npm package', url: 'https://www.npmjs.com/package/@albro3459/codex-thread' },
   },
   {
     name: 'VS Code Debugger MCP',
+    group: 'Agent utilities',
+    summary: 'Agent-assisted debugging',
     description: 'A maintained fork of the VS Code debugger extension, with updated MCP transports, client configuration, and fixes for agent debugging workflows.',
     repository: 'https://github.com/Albro3459/VsCodeDebugger-MCP',
     destination: { label: 'VS Code Marketplace', url: 'https://marketplace.visualstudio.com/items?itemName=Albro3459.mcp-vscode-debugger' },
@@ -63,7 +93,7 @@ export type Project = {
   intro: string;
   role: string;
   highlights: { title: string; description: string; link?: { label: string; url: string } }[];
-  images: { file: string; alt: string; caption: string }[];
+  images: ProjectScreenshot[];
   tools?: DeveloperTool[];
   credit?: string;
 };
@@ -130,16 +160,13 @@ export const projects: Project[] = [
   {
     slug: 'ai-developer-tools', name: 'AI & Developer Tools', category: 'Developer tools', kind: 'CLI TOOLS · AGENT INTEGRATIONS',
     headline: 'Tools for coding-agent workflows',
-    description: 'CodeLaunch, browser automation, profile management, conversation retrieval, and VS Code debugging integrations.',
+    description: 'Tools for remote coding, AI agent browser use, and managing agent profiles and chat history.',
     tags: ['Node.js', 'Chrome CDP', 'MCP', 'CLI'],
-    intro: 'Built tools for the development workflows I use: remote coding-agent access, persistent browser sessions, separate provider profiles, and structured conversation retrieval. I also maintain a VS Code debugger extension fork for agent-driven debugging.',
-    role: 'CLI development, setup automation & open-source maintenance',
+    intro: 'I built tools for AI-assisted development, including CodeWarp’s browser terminal integration, remote coding-agent access, persistent browser sessions, separate provider profiles, and conversation retrieval. I also maintain a VS Code debugger extension fork.',
+    role: 'Browser integration, CLI development & open-source maintenance',
     highlights: [],
     tools: developerTools,
-    images: [
-      { file: 'codelaunch-desktop', alt: 'CodeLaunch remote coding environment on desktop', caption: 'CodeLaunch setup for remote access to T3 Code from a desktop browser.' },
-      { file: 'codelaunch-mobile', alt: 'CodeLaunch remote coding environment on a phone', caption: 'The same CodeLaunch environment accessed from a phone.' },
-    ],
+    images: [],
     credit: 'CodeLaunch integrates existing products, including T3 Code. VS Code Debugger MCP is a maintained fork. The linked repositories credit their upstream projects.',
   },
   {
@@ -180,12 +207,30 @@ export const projects: Project[] = [
     credit: 'Created with GitHub collaborators markstubbs04, MParkerP, rferrell03, and Myles82. The public repository is a copy of the private team project, so the original commit history is unavailable.',
   },
   {
+    slug: 'codewarp', name: 'CodeWarp', category: 'Developer tools', kind: 'DEVELOPER TOOLS · REMOTE WORKFLOWS',
+    isFeatured: false,
+    headline: 'Persistent Warp terminals and SSH file editing in T3 Code',
+    description: 'A browser-tested T3 Code fork with persistent Warp terminals, SSH file editing, and a lighter WebAssembly build.',
+    tags: ['Rust', 'WebAssembly', 'TypeScript', 'SSH'], repository: 'https://github.com/Albro3459/CodeWarp',
+    intro: 'Integrated Warp’s WebAssembly terminal into T3 Code using PanelWarp. I built and tested the browser integration for remote development, with a file panel and terminals that stay with each coding thread.',
+    role: 'Browser integration, terminal performance & remote file editing',
+    highlights: [
+      { title: 'Terminals that survive refresh', description: 'One Warp runtime per browser tab serves separate terminal tabs and split panes for each thread. The terminal host keeps shells running when the page refreshes.' },
+      { title: 'File editing over SSH', description: 'Browse directories, preview files, and edit them over an active SSH session opened in Warp.' },
+      { title: 'WebAssembly performance', description: 'In Chrome benchmarks of the standalone Warp host, my changes reduced the Wasm binary from 106 MB to 50 MB and cut Wasm memory from 211 MB to 54 MB with 20 idle terminal tabs.', link: { label: 'Benchmark results', url: 'https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes' } },
+    ],
+    images: [
+      { file: 'codewarp-desktop', alt: 'CodeWarp in dark mode with Nightly artwork, a draft thread, and two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
+    ],
+    credit: 'Built on T3 Code, Warp, and PanelWarp.',
+  },
+  {
     slug: 'codelaunch', name: 'CodeLaunch', category: 'Developer tools', kind: 'DEVELOPER TOOLS · REMOTE WORKFLOWS',
     isFeatured: false,
     headline: 'Remote coding-agent setup automation',
-    description: 'Setup scripts for remote T3 Code access, with optional Cloudflare Tunnel and Access integration.',
+    description: 'Setup scripts for remote access to T3 Code or CodeWarp, with optional Cloudflare Tunnel and Access integration.',
     tags: ['Shell', 'T3 Code', 'Cloudflare'], repository: 'https://github.com/Albro3459/CodeLaunch',
-    intro: 'Created setup scripts and documentation for remote access to coding agents through T3 Code. The default configuration uses T3 Connect, with optional self-hosted HTTPS and agent integration modes.',
+    intro: 'Created setup scripts and documentation for remote access to coding agents. The default T3 Code setup uses T3 Connect. The self-hosted setup can serve T3 Code or CodeWarp over a private network or through Cloudflare.',
     role: 'Workflow design, setup automation & documentation',
     highlights: [
       { title: 'Setup automation', description: 'The default path uses T3 Connect. Setup tooling and documentation bring the configuration into a repeatable workflow.' },
@@ -193,12 +238,12 @@ export const projects: Project[] = [
       { title: 'Desktop and mobile access', description: 'The public project includes desktop and phone examples of accessing the configured coding environment while away from the host.' },
     ],
     images: [
-      { file: 'codelaunch-desktop', alt: 'CodeLaunch remote coding workflow on desktop', caption: 'A desktop view of the remote coding environment.' },
-      { file: 'codelaunch-mobile', alt: 'CodeLaunch remote coding workflow on a phone', caption: 'Remote coding environment on mobile.' },
+      { file: 'codelaunch-desktop', alt: 'T3 Code accessed through CodeLaunch in a desktop browser', caption: 'T3 Code accessed through CodeLaunch on desktop.' },
+      { file: 'codelaunch-mobile', alt: 'T3 Code accessed through CodeLaunch on a phone', caption: 'The same T3 Code environment on a phone.' },
     ], credit: 'CodeLaunch configures and integrates existing tools, including T3 Code. Those upstream products belong to their respective creators.',
   },
   {
-    slug: 'br0wser', name: 'br0wser', category: 'Developer tools', kind: 'CLI · BROWSER AUTOMATION',
+    slug: 'br0wser', name: 'br0wser', category: 'Developer tools', kind: 'CLI · PERSISTENT BROWSER SESSIONS',
     isFeatured: false,
     headline: 'Persistent Chrome sessions for coding agents',
     description: 'JavaScript CLI for launching and reusing Chrome sessions through the DevTools Protocol.',
