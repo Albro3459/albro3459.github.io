@@ -27,7 +27,7 @@ export const developerTools: DeveloperTool[] = [
   },
   {
     name: 'CodeLaunch',
-    description: 'Setup automation and documentation for remote coding-agent access through T3 Connect, with optional Cloudflare Tunnel and Access integration.',
+    description: 'Setup automation and documentation for remote access to T3 Code or CodeWarp, with optional Cloudflare Tunnel and Access integration.',
     repository: 'https://github.com/Albro3459/CodeLaunch',
     caseStudy: '/projects/codelaunch/',
   },
@@ -153,10 +153,7 @@ export const projects: Project[] = [
     role: 'Browser integration, CLI development & open-source maintenance',
     highlights: [],
     tools: developerTools,
-    images: [
-      { file: 'codelaunch-desktop', alt: 'CodeLaunch remote coding environment on desktop', caption: 'CodeLaunch setup for remote access to T3 Code from a desktop browser.' },
-      { file: 'codelaunch-mobile', alt: 'CodeLaunch remote coding environment on a phone', caption: 'The same CodeLaunch environment accessed from a phone.' },
-    ],
+    images: [],
     credit: 'CodeLaunch integrates existing products, including T3 Code. VS Code Debugger MCP is a maintained fork. The linked repositories credit their upstream projects.',
   },
   {
@@ -200,9 +197,9 @@ export const projects: Project[] = [
     slug: 'codelaunch', name: 'CodeLaunch', category: 'Developer tools', kind: 'DEVELOPER TOOLS · REMOTE WORKFLOWS',
     isFeatured: false,
     headline: 'Remote coding-agent setup automation',
-    description: 'Setup scripts for remote T3 Code access, with optional Cloudflare Tunnel and Access integration.',
+    description: 'Setup scripts for remote access to T3 Code or CodeWarp, with optional Cloudflare Tunnel and Access integration.',
     tags: ['Shell', 'T3 Code', 'Cloudflare'], repository: 'https://github.com/Albro3459/CodeLaunch',
-    intro: 'Created setup scripts and documentation for remote access to coding agents through T3 Code. The default configuration uses T3 Connect, with optional self-hosted HTTPS and agent integration modes.',
+    intro: 'Created setup scripts and documentation for remote access to coding agents. The default T3 Code setup uses T3 Connect. The self-hosted setup can serve T3 Code or CodeWarp over a private network or through Cloudflare.',
     role: 'Workflow design, setup automation & documentation',
     highlights: [
       { title: 'Setup automation', description: 'The default path uses T3 Connect. Setup tooling and documentation bring the configuration into a repeatable workflow.' },
@@ -210,8 +207,8 @@ export const projects: Project[] = [
       { title: 'Desktop and mobile access', description: 'The public project includes desktop and phone examples of accessing the configured coding environment while away from the host.' },
     ],
     images: [
-      { file: 'codelaunch-desktop', alt: 'CodeLaunch remote coding workflow on desktop', caption: 'A desktop view of the remote coding environment.' },
-      { file: 'codelaunch-mobile', alt: 'CodeLaunch remote coding workflow on a phone', caption: 'Remote coding environment on mobile.' },
+      { file: 'codelaunch-desktop', alt: 'T3 Code accessed through CodeLaunch in a desktop browser', caption: 'T3 Code accessed through CodeLaunch on desktop.' },
+      { file: 'codelaunch-mobile', alt: 'T3 Code accessed through CodeLaunch on a phone', caption: 'The same T3 Code environment on a phone.' },
     ], credit: 'CodeLaunch configures and integrates existing tools, including T3 Code. Those upstream products belong to their respective creators.',
   },
   {
