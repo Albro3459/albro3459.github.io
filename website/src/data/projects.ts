@@ -37,7 +37,7 @@ export const developerTools: DeveloperTool[] = [
   {
     name: 'br0wser',
     group: 'Remote & browser',
-    summary: 'Reusable Chrome sessions',
+    summary: 'Persistent Chrome sessions',
     description: 'A CLI that lets coding agents reconnect to Chrome through the DevTools Protocol while preserving tabs, cookies, and signed-in sessions.',
     repository: 'https://github.com/Albro3459/br0wser',
     caseStudy: '/projects/br0wser/',
@@ -160,7 +160,7 @@ export const projects: Project[] = [
   {
     slug: 'ai-developer-tools', name: 'AI & Developer Tools', category: 'Developer tools', kind: 'CLI TOOLS · AGENT INTEGRATIONS',
     headline: 'Tools for coding-agent workflows',
-    description: 'Tools for coding remotely, automating tasks in Chrome, and managing AI coding sessions.',
+    description: 'Tools for coding remotely, sharing persistent Chrome sessions with AI assistants, and managing agent profiles and chat history.',
     tags: ['Node.js', 'Chrome CDP', 'MCP', 'CLI'],
     intro: 'I built tools for AI-assisted development, including CodeWarp’s browser terminal integration, remote coding-agent access, persistent browser sessions, separate provider profiles, and conversation retrieval. I also maintain a VS Code debugger extension fork.',
     role: 'Browser integration, CLI development & open-source maintenance',
@@ -243,7 +243,7 @@ export const projects: Project[] = [
     ], credit: 'CodeLaunch configures and integrates existing tools, including T3 Code. Those upstream products belong to their respective creators.',
   },
   {
-    slug: 'br0wser', name: 'br0wser', category: 'Developer tools', kind: 'CLI · BROWSER AUTOMATION',
+    slug: 'br0wser', name: 'br0wser', category: 'Developer tools', kind: 'CLI · PERSISTENT BROWSER SESSIONS',
     isFeatured: false,
     headline: 'Persistent Chrome sessions for coding agents',
     description: 'JavaScript CLI for launching and reusing Chrome sessions through the DevTools Protocol.',
