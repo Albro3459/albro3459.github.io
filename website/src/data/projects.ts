@@ -1,3 +1,11 @@
+export type ProjectScreenshot = {
+  file: string;
+  alt: string;
+  caption: string;
+  width?: number;
+  height?: number;
+};
+
 export type DeveloperTool = {
   name: string;
   description: string;
@@ -5,9 +13,18 @@ export type DeveloperTool = {
   caseStudy?: string;
   destination?: { label: string; url: string };
   credit?: string;
+  screenshot?: ProjectScreenshot;
 };
 
 export const developerTools: DeveloperTool[] = [
+  {
+    name: 'CodeWarp',
+    description: 'A T3 Code fork that embeds Warp in the browser. Each thread has its own terminal tabs and split panes, and running shells survive a page refresh. Open and edit remote files over an existing Warp SSH session. In Chrome benchmarks of the standalone Warp host, my changes cut the Wasm file from 106 MB to 50 MB and Wasm memory with 20 idle terminal tabs from 211 MB to 54 MB.',
+    repository: 'https://github.com/Albro3459/CodeWarp',
+    destination: { label: 'Read the benchmarks', url: 'https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes' },
+    credit: 'Built on T3 Code, Warp, and PanelWarp. I developed the browser integration and verified the terminal and file workflows in Chrome.',
+    screenshot: { file: 'codewarp-desktop', alt: 'CodeWarp demo workspace with a draft thread beside two stacked Warp terminal panes', caption: 'A demo thread with Warp tabs and split terminal panes.', width: 1600, height: 1000 },
+  },
   {
     name: 'CodeLaunch',
     description: 'Setup automation and documentation for remote coding-agent access through T3 Connect, with optional Cloudflare Tunnel and Access integration.',
@@ -63,7 +80,7 @@ export type Project = {
   intro: string;
   role: string;
   highlights: { title: string; description: string; link?: { label: string; url: string } }[];
-  images: { file: string; alt: string; caption: string }[];
+  images: ProjectScreenshot[];
   tools?: DeveloperTool[];
   credit?: string;
 };
@@ -130,10 +147,10 @@ export const projects: Project[] = [
   {
     slug: 'ai-developer-tools', name: 'AI & Developer Tools', category: 'Developer tools', kind: 'CLI TOOLS · AGENT INTEGRATIONS',
     headline: 'Tools for coding-agent workflows',
-    description: 'CodeLaunch, browser automation, profile management, conversation retrieval, and VS Code debugging integrations.',
+    description: 'CodeWarp, remote coding setup, browser automation, profile management, conversation retrieval, and VS Code debugging integrations.',
     tags: ['Node.js', 'Chrome CDP', 'MCP', 'CLI'],
-    intro: 'Built tools for the development workflows I use: remote coding-agent access, persistent browser sessions, separate provider profiles, and structured conversation retrieval. I also maintain a VS Code debugger extension fork for agent-driven debugging.',
-    role: 'CLI development, setup automation & open-source maintenance',
+    intro: 'I built tools for AI-assisted development, including CodeWarp’s browser terminal integration, remote coding-agent access, persistent browser sessions, separate provider profiles, and conversation retrieval. I also maintain a VS Code debugger extension fork.',
+    role: 'Browser integration, CLI development & open-source maintenance',
     highlights: [],
     tools: developerTools,
     images: [

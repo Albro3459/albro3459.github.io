@@ -1355,6 +1355,15 @@ h2 span {
   margin-top:16px;
 }
 
+.developer-tool .gallery-figure {
+  margin-top:18px;
+}
+
+.developer-tool .gallery-trigger {
+  height:auto;
+  padding:0;
+}
+
 .case-credit {
   font-size:11px!important;
   color:var(--muted);

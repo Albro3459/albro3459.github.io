@@ -1,6 +1,6 @@
 # Content sources
 
-Research date: October 28, 2026.
+Initial research date: October 28, 2026.
 
 - [GitHub profile and pinned projects](https://github.com/Albro3459)
 - [CloudGateway](https://github.com/Albro3459/CloudGateway): architecture, clients, infrastructure, and public screenshots
@@ -8,6 +8,7 @@ Research date: October 28, 2026.
 - [StreamTracker on the App Store](https://apps.apple.com/us/app/streamtracker/id6770622039): confirmed developer Alexander Brodsky and support links to the StreamTrack repository
 - [ClipboardHistory](https://github.com/Albro3459/ClipboardHistory): native app and keyboard shortcut features
 - [ClipboardHistory demo](https://youtu.be/p2S1_Rhee5o)
+- [CodeWarp](https://github.com/Albro3459/CodeWarp), [browser benchmarks](https://github.com/Albro3459/CodeWarp/blob/main/docs/measurements.md#after-the-fixes): browser terminal integration, SSH file editing, and standalone Chrome measurements
 - [CodeLaunch](https://github.com/Albro3459/CodeLaunch): remote setup tooling and public screenshots
 - [br0wser](https://github.com/Albro3459/br0wser): persistent CDP sessions and agent skills
 - [t3-thread](https://github.com/Albro3459/t3-thread): read-only conversation retrieval and structured output
@@ -23,7 +24,7 @@ Research date: October 28, 2026.
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/wordle-archive-navigation/cbpfglhkldenokgjofgpddhcpbhaijgi): published extension name, behavior, and developer identity
 - User-supplied Alexander Brodsky resume: professional experience, dates, education, and contact information
 
-Screenshot URLs are recorded in the asset manifest. The portfolio serves optimized local copies. The ClipboardHistory and developer-tool card artwork is original vector/CSS illustration, rather than a screenshot. ClipboardHistory also includes actual app screenshots in its gallery. Terminal text on the cards is an editorial illustration, not captured output.
+Screenshot sources are recorded in the asset manifest. The portfolio serves optimized local copies. The ClipboardHistory and developer-tool card artwork uses original vector and CSS illustrations, including the terminal text on those cards. ClipboardHistory includes app screenshots in its gallery, and the CodeWarp entry includes a browser capture from a demo workspace.
 
 CloudGateway’s current public architecture uses OCI for VPN servers. The portfolio does not make zero-logging claims or invent adoption figures. StreamTrack’s initial classroom project and later independent rewrite are credited separately. CodeLaunch configures existing products and does not claim ownership of T3 Code or other upstream tools.
 

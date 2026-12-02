@@ -1,0 +1,13 @@
+---
+import type { ProjectScreenshot } from '../data/projects';
+
+type Props = { image: ProjectScreenshot; reveal?: boolean };
+const { image, reveal } = Astro.props;
+const src = `/images/${image.file}.webp`;
+---
+<figure class="gallery-figure" data-reveal={reveal ? '' : undefined}>
+  <button class="gallery-trigger" type="button" aria-label={`Expand: ${image.alt}`} data-image={src} data-alt={image.alt} data-caption={image.caption}>
+    <img src={src} alt={image.alt} width={image.width} height={image.height} loading="lazy" />
+  </button>
+  <figcaption>{image.caption}</figcaption>
+</figure>
